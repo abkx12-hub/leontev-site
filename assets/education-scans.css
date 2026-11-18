@@ -1,0 +1,8 @@
+/* Readable, consistent previews of the original credential scans. */
+.credential{grid-template-columns:minmax(0,1fr) 320px}
+.credential-preview{box-sizing:border-box;width:100%;max-width:320px;padding:10px;background:#fff;border:1px solid #c5cfc6;border-radius:6px;box-shadow:0 6px 22px rgba(25,55,44,.045);text-decoration:none}
+.credential-preview img{display:block;width:100%;height:auto;max-height:none;object-fit:contain}
+.credential-caption{display:block;padding:10px 6px 3px;border-top:1px solid #edf1ed;color:#365c4c;font-size:15px;line-height:1.45;text-align:center}
+.credential-preview:hover{border-color:#688a78;box-shadow:0 8px 26px rgba(25,55,44,.09)}
+@media(max-width:850px) and (min-width:601px){.credential{grid-template-columns:minmax(0,1fr) 260px;gap:25px}}
+@media(max-width:600px){.credential{grid-template-columns:1fr;gap:20px}.credential-preview{justify-self:start}}
