@@ -6,6 +6,34 @@
 <meta property="og:title" content="Павел Леонтьев — визитка"><meta property="og:url" content="https://leontev.pro/card/"><meta property="og:description" content="Связаться с Павлом Леонтьевым по телефону, в MAX или по почте. Сохранить номер и показать QR-код."><meta property="og:image" content="https://leontev.pro/assets/private/pavel.jpg">
 <meta name="twitter:card" content="summary">
 <link rel="icon" href="/assets/private/pl.svg" type="image/svg+xml"><link rel="stylesheet" href="/assets/private/site.css">
+<style>
+/* Keep the portrait prominent and leave the contact buttons within reach. */
+.card main{padding-block:12px}
+.vcard .portrait{
+  width:clamp(176px,30vh,252px);
+  width:min(65vw,clamp(176px,30svh,252px));
+  margin-bottom:14px;
+  border:4px solid #fffcf6;
+  box-shadow:0 0 0 1px #b698616b
+}
+.vcard .crown{height:clamp(80px,12svh,108px);vertical-align:top}
+html[data-look=winter] .vcard .portrait{margin-top:-34px}
+@media(max-height:760px){
+  .card main{padding-block:8px}
+  .vcard{padding-bottom:8px}
+  .vcard .portrait{margin-bottom:10px}
+  .vcard .channels{margin:12px 0}
+  .vcard .numbers{margin:7px 0}
+  .vcard .more{padding-top:4px}
+  .vcard p{margin:7px 0}
+}
+@media(max-height:690px){
+  .vcard .channels{margin:9px 0}
+  .vcard .numbers{margin:5px 0}
+  .vcard .crown{height:76px}
+  .vcard .portrait{width:clamp(168px,28svh,192px)}
+}
+</style>
 <script defer src="/assets/private/site.js"></script><script defer src="/assets/private/season.js"></script><meta name="robots" content="noindex,follow"></head><body class="card"><main id="main"><div class="vcard" id="top"><div class="cardbar"><a class="mini" href="/">LEONTEV.PRO</a><button type="button" class="only-snow weather" title="Остановить снег" aria-label="Остановить снег" aria-pressed="true"><svg viewbox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v20M3.34 7l17.32 10M3.34 17 20.66 7M9.5 3.9 12 6l2.5-2.1M9.5 20.1 12 18l2.5 2.1M3.8 10.1 6.8 9l-.6-3.15M20.2 13.9 17.2 15l.6 3.15M3.8 13.9 6.8 15l-.6 3.15M20.2 10.1 17.2 9l.6-3.15" stroke-width="1.35"></path></svg></button></div><div class="only-snow crown"><button type="button" class="token" data-wish aria-label="Открыть новогоднее пожелание" aria-haspopup="dialog">2027</button></div>
 <img class="portrait" src="/assets/private/pavel.jpg" width="768" height="768" alt="Павел Леонтьев"><h1 id="name">Павел Леонтьев</h1><p>Переговоры для собственников бизнеса</p>
 <div class="channels"><a class="channel max" href="https://max.ru/u/f9LHodD0cOIlFPeC7fjqiftAOPJhb94BRVUTJibuhFbhBWIT3RSeWDcrhGE" target="_blank" rel="noopener noreferrer" title="Написать в MAX" aria-label="Написать в MAX"><i><svg aria-hidden="true" viewbox="0 0 24 24" width="26" height="26" fill="currentColor"><path fill-rule="evenodd" d="M12.22 2a9.99 9.99 0 1 1-4.78 18.76c-1.45.96-3.56 1.44-4.4.56-.8-.85-.32-2.24-.43-3.75C2.46 15.8 2 14 2 12.08A10.05 10.05 0 0 1 12.22 2ZM6.99 12.24c0 1.72.43 3.04.99 3.93.25.39.48.5.84.36l1.13-.55A4.95 4.95 0 0 0 17.13 12c.03-2.9-2.22-5.07-5.03-5.07-2.99 0-5.11 2.39-5.11 5.31Z"></path></svg></i></a><a class="channel mail" href="mailto:leontev@leontevpro.ru" title="Почта · leontev@leontevpro.ru" aria-label="Почта · leontev@leontevpro.ru"><i><svg viewbox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.25" y="4.65" width="19.5" height="14.7" rx="2.6"></rect><path d="m3 6 9 7 9-7"></path></svg></i></a><a class="channel phone" href="tel:+79264360320" title="Позвонить · +7 926 436-03-20" aria-label="Позвонить · +7 926 436-03-20"><i><svg aria-hidden="true" viewbox="0 0 24 24" width="22" height="22" fill="currentColor" stroke="currentColor" stroke-width=".9" stroke-linecap="round" stroke-linejoin="round"><path d="M7.6 2.8c.55.04 1 .43 1.16.96l1.02 3.57c.16.55.01 1.07-.4 1.48l-1.63 1.67a15 15 0 0 0 5.78 5.77l1.68-1.64c.4-.4.92-.56 1.46-.4l3.57 1.02c.56.16.92.61.96 1.16l.08 2.59c.04 1.44-1.07 2.53-2.5 2.38C10.2 20.5 3.5 13.8 2.64 5.22c-.15-1.43.94-2.54 2.38-2.5Z"></path></svg></i></a><a class="qr-open" id="show-qr" title="Показать QR-код визитки" aria-label="Показать QR-код визитки" href="/card/qr-card.png"><svg viewbox="0 0 24 24" width="25" height="25" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="6.5" height="6.5" rx="1"></rect><rect x="14.5" y="3" width="6.5" height="6.5" rx="1"></rect><rect x="3" y="14.5" width="6.5" height="6.5" rx="1"></rect><path d="M14 14h3v3h-3zm7 0v3m-7 4h3m4 0h-.4"></path></svg></a></div>
