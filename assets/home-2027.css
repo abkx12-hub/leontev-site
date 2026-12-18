@@ -83,7 +83,7 @@ body .header{background:#071b2c;color:#faf7f0;height:80px;border-color:#e8dabc28
 .compact-experience .practice-tile .tile-copy{padding:10px 4px 10px 0;height:100%;gap:10px}
 .compact-experience .practice-tile .tile-title{font-size:clamp(20px,1.7vw,25px);line-height:1.17}
 .compact-experience .tile-lead{font-size:15px;line-height:1.45}
-.compact-experience .tile-action{display:inline-flex;align-items:center;min-height:38px;border-radius:30px;padding:6px 15px;background:var(--wash);color:var(--accent);text-decoration:none;font-weight:580;font-size:14px}
+.compact-experience .tile-action{display:inline-flex;align-items:center;gap:7px;min-height:38px;border-radius:30px;padding:6px 15px;background:var(--wash);color:var(--accent);text-decoration:none;font-weight:580;font-size:14px}
 .offer-focus,.media-panel,.education-feature,.participation-note,.decision-route li{border-radius:24px}
 .route-phases a,.service-disclosure[open],.service-disclosure summary{border-radius:18px}
 .service-disclosure summary{padding-inline:12px}
@@ -205,9 +205,9 @@ body .header{height:68px}
 }
 @media(max-width:520px){
 .compact-experience .practice-tile>a{position:relative;display:block;padding:21px}
-.compact-experience .practice-tile img{position:absolute;top:19px;right:17px;width:62px;border-radius:15px}
-.compact-experience .practice-tile .tile-topic{padding-right:68px;min-height:24px}
-.compact-experience .tile-copy .tile-title{padding-right:52px;font-size:19px}
+.compact-experience .practice-tile img{position:absolute;top:21px;right:20px;width:54px;border-radius:15px}
+.compact-experience .practice-tile .tile-topic{display:flex;align-items:center;min-height:54px;padding-right:68px}
+.compact-experience .tile-copy .tile-title{padding-right:0;font-size:19px}
 .compact-experience .tile-copy .tile-lead{font-size:15px}
 .compact-experience .practice-tile .tile-action{margin-top:3px}
 }
@@ -234,10 +234,9 @@ body .wrap{width:calc(100% - 32px)}
 .first .promise{font-size:15.5px}
 .addresses .channel{font-size:15px;padding-right:14px;gap:11px}
 .contact-title h2{font-size:33px}
-.compact-media .media-panel h2{font-size:32px}
 .compact-experience .practice-tile>a{padding:15px}
-.compact-experience .tile-copy .tile-title{font-size:18px;padding-right:42px}
-.compact-experience .practice-tile img{width:49px;right:12px}
+.compact-experience .tile-copy .tile-title{font-size:18px;padding-right:0}
+.compact-experience .practice-tile img{width:49px;right:14px;top:16px}
 .postcard{padding-inline:15px}
 }
 @media(prefers-reduced-motion:reduce){
@@ -268,6 +267,17 @@ html{scroll-behavior:auto}
   .first .offer{min-width:0}
 }
 @media(max-width:340px) {
-  .compact-media .media-panel h2{font-size:clamp(26px,8vw,30px)}
   .service-disclosure summary h3,.joint-feature h2,.tile-copy,.business-contact h2{overflow-wrap:anywhere}
 }
+
+/* Size long Russian headings to their actual column, including compact screens. */
+.compact-media .media-panel > div{min-width:0;container-type:inline-size}
+.compact-media .media-panel h2{font-size:clamp(24px,3.9vw,54px);overflow-wrap:anywhere;line-height:1.1}
+.compact-media .media-panel .text-link{white-space:normal;max-width:100%}
+@media(max-width:900px){.compact-media .media-panel{grid-template-columns:minmax(0,1fr);gap:26px}}
+@media(max-width:600px){
+ .compact-media .media-panel{padding:clamp(19px,6vw,32px);margin-inline:0}
+ .compact-media .media-panel h2{font-size:clamp(23px,7.5vw,42px)}
+ .compact-media .media-panel .text-link{font-size:15px;gap:7px}
+}
+@supports (font-size:1cqw){.compact-media .media-panel h2{font-size:clamp(23px,10.3cqw,52px)}}
