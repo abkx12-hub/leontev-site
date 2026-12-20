@@ -1,0 +1,107 @@
+/* Павел Леонтьев · светлая палитра и новогоднее пожелание */
+body{background:#faf6ed}
+.snow-jewels,.star-rule,.greeting .celebration{display:none}
+html.lit{--shade:#113b32;--bronze:#855b26;--vellum:#faf6ed}
+.lit body>header{background:linear-gradient(116deg,#102c29,#183d35)}
+.lit body>header .header{border-color:transparent;min-height:clamp(76px,6.9vw,96px)}
+.lit body>header:after{content:"";position:absolute;height:2px;bottom:-1px;left:0;right:0;background:linear-gradient(90deg,#ab8550,#f7dfab 15%,#aa7c3d 60%,#f2d29b 85%,#a37d47)}
+.lit .hall{color:var(--shade);position:relative;isolation:isolate;background:
+radial-gradient(ellipse at 18% 18%,#fffdf7 5%,transparent 65%),
+linear-gradient(114deg,#f2eada 0%,#faf7ee 42%,#f1e5ce 75%,#f9f4e7 93%);overflow:hidden}
+.lit .hall:before{content:"";position:absolute;inset:0;pointer-events:none;z-index:-1;background:linear-gradient(120deg,transparent 40%,#fffdf6a8 46%,#fffdf685 52%,transparent 53%,transparent 54%,#fffcf598 56%,#fffcf53b 61%,transparent 62%);filter:blur(7px)}
+.lit .front{position:relative;padding:clamp(36px,3.6vw,54px) 0 clamp(42px,4vw,64px)}
+.lit .offer h1 em,.lit .offer .kicker{color:var(--bronze)}
+.lit .offer h1{letter-spacing:-.042em}
+.lit .offer .kicker{letter-spacing:.175em;display:flex;align-items:center;gap:15px}
+.lit .offer .kicker:before{content:"";width:38px;height:1px;background:#ab8750}
+.lit .offer .lead{color:#324b45;line-height:1.5}
+.lit .offer .btn{background:var(--shade);color:#fffaee}
+.lit .offer .btn:hover{background:#245548}
+.lit .channel i{box-shadow:inset 0 0 0 1px #1028260c}
+.lit .heroimg{box-shadow:0 16px 32px -16px #563a196b,0 1px 0 #a98147;border-radius:6px}
+.lit .heroimg img{border-radius:6px}
+.lit .heroimg:after{border-radius:2px;border-color:#ffe4b68c}
+.lit .snow-jewels{position:absolute;display:block;top:0;right:43.5%;width:min(8.8%,115px);color:#a47d42;pointer-events:none;filter:drop-shadow(0 2px 2px #d7b57640)}
+.lit .snow-jewels .glint{animation:pulse 5.2s ease-in-out infinite}
+@keyframes pulse{0%,100%{opacity:.75}50%{opacity:.24}}
+.lit .greeting{background:linear-gradient(107deg,#143e36,#082722 57%,#001310);border-radius:14px;border:1px solid #c09f67;box-shadow:0 9px 25px -17px #0a302876;color:#fff3d9;width:min(97%,520px);min-height:116px}
+.lit .greeting:before{width:100%;background:linear-gradient(90deg,#133d3500 0%,#133d3500 36%,#10352f 43%,#0a2c2400 66%),url(winter.webp) right center/auto 122% no-repeat;mask-image:linear-gradient(90deg,transparent 36%,black 66%);filter:brightness(1.16) saturate(1.04)}
+.lit .greeting:after{content:"";position:absolute;inset:5px;border:1px solid #f8d89852;pointer-events:none;border-radius:10px}
+.lit .greeting .celebration{display:block;font:400 clamp(26px,2.45vw,34px)/1.15 var(--serif);letter-spacing:-.03em;color:#ffe0a9}
+.lit .personal-note{font-weight:500;letter-spacing:.01em;font-size:15px}
+.lit .personal-note svg{display:block;color:#ffe0a9}
+.lit .groove{position:relative;z-index:1}
+.lit #flakes i{background:#fff;box-shadow:0 0 6px #e2b974af}
+.lit #flakes i:nth-child(3n){background:#bf995a}
+.lit #wish{border-radius:17px;background:var(--vellum);color:var(--shade);box-shadow:0 19px 90px -14px #11292199,0 0 0 1px #d6b67b}
+.lit #wish::backdrop{background:#13292180;backdrop-filter:blur(6px)}
+.lit .postcard{position:relative;background:linear-gradient(117deg,#fffcf4,#f9f0df);padding-bottom:clamp(28px,4.6vh,40px)}
+.lit .postcard:before{background:url(winter.webp) center/cover no-repeat;filter:brightness(1.13);border-bottom:2px solid #caa460}
+.lit .postcard:after{content:"";position:absolute;inset:7px;pointer-events:none;box-shadow:inset 0 0 0 1px #c0985860;border-radius:12px}
+.lit .postcard h2{font-size:clamp(32px,5.5vw,45px);margin:clamp(22px,3.8vh,35px) auto 19px;letter-spacing:-.04em}
+.lit .postcard p{max-width:85%;font-size:clamp(16px,2vw,19px);line-height:1.48;color:#2a423a}
+.lit .postcard .numerals{font:42px/1 var(--serif);top:min(15vw,91px);color:#ffdea1}
+.lit .star-rule{display:block;margin:19px auto 10px;width:37%;height:19px;color:#a3793b}
+.lit .postcard .sign{margin-top:0;padding:0;font-size:clamp(22px,3vw,26px);color:#835823}
+.lit .exit{background:#0a2924b3;color:#fff7e7}
+html:not([data-look=winter]) .snow-jewels{display:none}
+@media(max-width:1080px){.lit .greeting{min-height:102px;width:100%}.lit .greeting:before{background-size:100% 100%,auto 110%;background-position:right center,right -20px center}}
+@media(max-width:935px){.lit .snow-jewels{display:none}.lit .greeting .celebration{font-size:24px}.lit .greeting:before{background-position:right center,right -27px center}}
+@media(max-width:740px){
+.lit body>header .header{min-height:67px}
+.lit .front{padding:18px 0 30px;gap:20px}
+.lit .heroimg{height:clamp(270px,82vw,430px);max-width:492px}
+.lit .heroimg img{object-position:50% 12%}
+.lit .snow-jewels{display:none}
+.lit .offer .kicker{gap:12px;font-size:10px;margin-bottom:11px}
+.lit .offer .kicker:before{width:24px}
+.lit .offer .kicker:after{content:"";height:1px;flex:1;background:linear-gradient(90deg,#be9b61,transparent)}
+.lit .offer .lead{line-height:1.43;margin-top:14px}
+.lit .offer .actions{margin-top:17px}
+.lit .greeting{width:min(100%,480px);min-height:96px;margin-top:18px}
+.lit .greeting:before{background-size:100% 100%,auto 111%;background-position:right center,right -27px center}
+.lit .personal-note{font-size:13px;gap:8px;margin-top:7px}
+.lit .postcard .numerals{font-size:clamp(26px,7.4vw,39px)}
+.lit .postcard p{line-height:1.4}
+}
+@media(max-width:360px){.lit .greeting .celebration{font-size:21px}.lit .greeting{min-height:83px}.lit .greeting:before{background-size:100% 100%,auto 104%}.lit .personal-note{font-size:12px}.lit .offer .kicker{font-size:9px}}
+
+/* Визитка. Верх остаётся изумрудным, контакты на светлой бумаге. */
+body.business-card{--serif:var(--ser);color-scheme:light;background:radial-gradient(ellipse at 36% 8%,#fffefa,#f6efdf 67%,#eee4d1)}
+.business-card article{box-shadow:0 18px 55px -22px #50392166,0 0 0 1px #b68e5066}
+.business-card .card-paper{margin-top:4.8cqw;background:linear-gradient(120deg,#fffdf7,#faf4e7);border-top:2px solid #d4b679;color:var(--shade)}
+.card-paper nav{margin-top:0;padding-top:4.8cqw;border:0}
+.card-paper .web{color:#fffaee}
+.card-paper .save{background:linear-gradient(108deg,#eed5a6,#f6e6c8 48%,#eed4a3);border:1px solid #c79e61}
+.card-paper :focus-visible{outline-color:#8e6229}
+.card-paper .contact{padding-block:4cqw}
+.card-paper .channels{margin-top:10px}
+.card-paper .quick{color:#25473e}
+.business-card .weather,.business-card .greeting{display:none}
+html[data-look=winter] .business-card .weather{display:flex;position:absolute;top:calc(2.1cqw + 46px);left:6.5cqw;border-radius:50%;border:1px solid #eacb8f66;color:var(--gold);background:#fff1bb09;z-index:1}
+html[data-look=winter] .business-card .greeting:not([hidden]){display:flex;align-items:center}
+html[data-look=winter] .card-paper .contact{padding-bottom:2.8cqw}
+html[data-look=winter] .card-paper{padding-bottom:5cqw}
+.business-card .greeting{position:relative;isolation:isolate;overflow:hidden;width:87%;min-height:clamp(77px,21cqw,94px);margin:0 auto;text-align:left}
+.business-card .greeting:before{content:"";position:absolute;inset:0;z-index:-1;background-size:100% 100%,auto 107%;background-position:right center,right -20px center}
+.business-card .groove{display:flex;flex-direction:column;align-items:flex-start;margin-left:5.5%;padding-block:12px}
+.business-card .greeting .celebration{font-size:clamp(18px,5.7cqw,25px)}
+.business-card .personal-note{display:flex;align-items:center;gap:7px;color:#fff9ef;margin-top:6px;font-size:clamp(12px,3.3cqw,14px)}
+.business-card .personal-note svg{width:19px}
+.business-card #wish{padding:0;border:0;width:min(91vw,550px);max-height:90dvh}
+.business-card .exit{z-index:3;right:8px;top:8px}
+.business-card .postcard:before{content:"";display:block;width:100%;aspect-ratio:2.4}
+.business-card .postcard h2{color:var(--shade);line-height:1.08}
+.business-card .postcard p{margin:0 auto}
+.business-card .postcard p+p{margin-top:1em}
+.business-card .postcard .numerals{position:absolute;left:8%;margin:0;letter-spacing:.045em;gap:9px}
+.business-card .numerals svg{width:23px;height:23px}
+html:has(.business-card dialog[open]){overflow:hidden}
+@media(max-width:495px){.business-card article{box-shadow:none}.business-card main{background:var(--vellum)}}
+@media(max-height:738px){.card-paper nav{padding-top:13px}.business-card .card-paper{margin-top:13px}.card-paper .contact{padding-top:13px}.business-card .greeting{min-height:78px}}
+@container(max-width:350px){.business-card .greeting:before{background-position:right center,right -25px center}}
+@media(prefers-reduced-motion:reduce){html[data-look=winter] .business-card .weather{display:none}}
+@media print{html.lit .snow-jewels,html[data-look=winter] .business-card .greeting,html[data-look=winter] .business-card .weather,.business-card #flakes{display:none!important}}
+
+@media(max-height:690px){.lit .postcard:before{aspect-ratio:2.9}.lit .postcard h2{margin:18px auto 13px}.lit .postcard .numerals{top:min(12vw,70px)}.lit .postcard .star-rule{margin:14px auto 6px}.lit .postcard p{font-size:16px}.lit .postcard .sign{font-size:22px}}
+@media(prefers-reduced-motion:reduce){.lit .glint{animation:none!important}}
