@@ -1,48 +1,146 @@
 <!doctype html>
-<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Павел Леонтьев — визитка</title><meta name="description" content="Связаться с Павлом Леонтьевым по телефону, в MAX или по почте. Сохранить номер и показать QR-код.">
-<link rel="canonical" href="https://leontev.pro/card/"><meta name="theme-color" content="#f6f2ea">
-<meta property="og:type" content="website"><meta property="og:site_name" content="Павел Леонтьев"><meta property="og:locale" content="ru_RU">
-<meta property="og:title" content="Павел Леонтьев — визитка"><meta property="og:url" content="https://leontev.pro/card/"><meta property="og:description" content="Связаться с Павлом Леонтьевым по телефону, в MAX или по почте. Сохранить номер и показать QR-код."><meta property="og:image" content="https://leontev.pro/assets/private/pavel.jpg">
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Павел Леонтьев · LEONTIEVA MEDIA</title>
+<meta name="description" content="Павел Леонтьев, партнёр по стратегии и развитию LEONTIEVA MEDIA. Сайты и контакты.">
+<meta name="robots" content="noindex,follow">
+<meta name="theme-color" content="#102d2c">
+<meta name="referrer" content="no-referrer">
+<link rel="canonical" href="https://leontev.pro/card/">
+<meta property="og:type" content="profile">
+<meta property="og:site_name" content="LEONTIEVA MEDIA">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:title" content="Павел Леонтьев · LEONTIEVA MEDIA">
+<meta property="og:url" content="https://leontev.pro/card/">
+<meta property="og:description" content="Партнёр по стратегии и развитию">
+<meta property="og:image" content="https://leontev.pro/assets/private/pavel.jpg">
+<meta property="og:image:alt" content="Павел Леонтьев">
 <meta name="twitter:card" content="summary">
-<link rel="icon" href="/assets/private/pl.svg" type="image/svg+xml"><link rel="stylesheet" href="/assets/private/site.css">
+<link rel="icon" href="../assets/private/pl.svg" type="image/svg+xml">
 <style>
-/* Keep the portrait prominent and leave the contact buttons within reach. */
-.card main{padding-block:12px}
-.vcard .portrait{
-  width:clamp(176px,30vh,252px);
-  width:min(65vw,clamp(176px,30svh,252px));
-  margin-bottom:14px;
-  border:4px solid #fffcf6;
-  box-shadow:0 0 0 1px #b698616b
-}
-.vcard .crown{height:clamp(80px,12svh,108px);vertical-align:top}
-html[data-look=winter] .vcard .portrait{margin-top:-34px}
-@media(max-height:760px){
-  .card main{padding-block:8px}
-  .vcard{padding-bottom:8px}
-  .vcard .portrait{margin-bottom:10px}
-  .vcard .channels{margin:12px 0}
-  .vcard .numbers{margin:7px 0}
-  .vcard .more{padding-top:4px}
-  .vcard p{margin:7px 0}
-}
-@media(max-height:690px){
-  .vcard .channels{margin:9px 0}
-  .vcard .numbers{margin:5px 0}
-  .vcard .crown{height:76px}
-  .vcard .portrait{width:clamp(168px,28svh,192px)}
-}
+:root{color-scheme:dark;--pine:#102d2c;--gold:#f0d7a9;--line:rgba(236,219,174,.27);--ser:Georgia,"Times New Roman",serif;font:16px/1.4 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;color:#fff9ed;background:#09201f}
+*{box-sizing:border-box}
+body,h1,h2,p{margin:0}
+body{background:radial-gradient(ellipse at 52% 0%,#244541 0%,#112f2d 46%,#091f1e 100%)}
+a,button{color:inherit;font:inherit;cursor:pointer;text-decoration:none;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+button{margin:0;border:0;padding:0;background:transparent}
+a:focus-visible,button:focus-visible{outline:3px solid #ffdda0;outline-offset:3px;border-radius:8px}
+svg,img{display:block}svg{flex:none}
+main{min-height:100vh;min-height:100svh;padding:22px 0;display:flex;align-items:center;justify-content:center}
+article{width:min(100%,448px);position:relative;container-type:inline-size;isolation:isolate;background:var(--pine);border-radius:25px;overflow:hidden;box-shadow:0 0 0 1px #cbb89029,0 21px 72px #04171670}
+header{display:flex;align-items:center;justify-content:space-between;position:absolute;z-index:2;inset:0 0 auto;padding:2.1cqw 4.4cqw 0 6.5cqw}
+.wordmark,.qr{min-height:44px;display:flex;align-items:center;color:var(--gold)}
+.wordmark{font:500 clamp(13px,3.86cqw,17.5px)/1 var(--ser);letter-spacing:.126em;white-space:nowrap}
+.qr{justify-content:center;width:44px;border-radius:50%;background:#102d2c52;color:#ffedc8}
+.qr svg{width:23px;height:23px}
+.cover{isolation:isolate;position:relative;display:flex;align-items:flex-end;padding:0 6.5cqw 1cqw;height:62cqw}
+.portrait{position:absolute;inset:0 0 0 auto;width:61%;z-index:-1}
+.portrait img{height:100%;width:100%;object-fit:cover;object-position:50% 11%}
+.portrait:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#102d2c,#102d2caf 11%,#102d2c00 40%),linear-gradient(0deg,#102d2c 0%,#102d2c00 37%,#102d2c00 78%,#102d2c99 100%)}
+h1,h2{font-family:var(--ser);font-weight:400;letter-spacing:-.034em;line-height:1.045}
+h1{font-size:clamp(30px,9.8cqw,45px);text-shadow:0 2px 14px #0017166b}
+.role{color:#e9cc97;margin:1.25cqw 6.5cqw 0;font-size:clamp(14px,4cqw,18px);font-weight:500;line-height:1.35;text-wrap:balance}
+nav,.contact,.winter{margin-inline:6.5cqw}
+nav{display:grid;gap:10px;margin-top:5.1cqw;border-top:1px solid var(--line);padding-top:5.3cqw}
+.web{display:flex;align-items:center;justify-content:space-between;gap:10px;border-radius:16px;min-height:clamp(65px,18.4cqw,81px);padding:10px 5cqw;box-shadow:inset 0 0 0 1px #ffecbe47;transition:transform .2s,filter .2s}
+.studio{background:linear-gradient(105deg,#753445,#582133)}
+.practice{background:linear-gradient(105deg,#2a5852,#1b423e)}
+.web strong,.web small{display:block}
+.web strong{font:400 clamp(20px,5.6cqw,25px)/1.15 var(--ser);letter-spacing:-.015em}
+.studio strong{font-size:clamp(15px,4.35cqw,19px);letter-spacing:.072em;line-height:1.35}
+.web small{font-size:clamp(13px,3.5cqw,15px);opacity:.84;letter-spacing:.015em;margin-top:1px}
+.web svg{width:23px;height:23px;color:var(--gold)}
+.contact{padding:5.25cqw 0 4.6cqw}
+.save,.channels,.channel,.channel i,.quick,.weather,.year{display:flex;align-items:center;justify-content:center}
+.save{width:100%;gap:10px;min-height:48px;border-radius:26px;font-weight:550;font-size:16px;background:#efd8b1;color:#102d2c}
+.save svg{width:20px;height:20px}
+.channels{gap:clamp(12px,5cqw,24px);margin:13px 0 2px}
+.channel{width:46px;height:46px;border-radius:50%;transition:transform .18s}
+.channel i{width:41px;height:41px;border-radius:50%;color:white;box-shadow:0 0 0 1px #ffffff2f}
+.max i{background:linear-gradient(138deg,#22c8f6 5%,#1a6dfe 43%,#7a39f8 82%)}
+.telegram i{background:linear-gradient(165deg,#34b9ef,#218bcc)}.telegram svg{transform:translateX(1px)}
+.mail i{background:#225a9f}.phone i{background:#258254}
+.quick{color:#e7eeeb;flex-wrap:wrap;gap:0 16px;font-size:clamp(13px,3.6cqw,15.5px);letter-spacing:-.01em}
+.quick a{white-space:nowrap;line-height:2.25}
+.winter{display:none;color:var(--gold);align-items:center;justify-content:center;padding-bottom:10px;margin-top:-3.8cqw;gap:7px}
+html[data-look=winter] .winter{display:flex}
+.winter span{flex:1;height:1px;background:var(--line)}
+.weather,.year{min-height:44px;min-width:44px}
+.weather svg{width:20px;height:20px}
+.weather[aria-pressed=false] svg{opacity:.6}
+.year{font:18px/1 var(--ser);letter-spacing:.18em;padding:0 10px 0 0}
+#flakes{position:fixed;inset:0;overflow:hidden;pointer-events:none;z-index:3}
+#flakes i{position:absolute;top:-8px;border-radius:50%;background:#fff7da;animation:fall linear infinite}
+@keyframes fall{to{transform:translate(-15px,104vh)}}
+dialog{color:#fff9ed;background:var(--pine);border:1px solid #e1c1926b;border-radius:24px;width:min(92%,385px);margin:auto;text-align:center;max-height:95vh;overflow:auto;padding:40px 26px 28px}
+dialog::backdrop{background:#061716bc}
+dialog h2{font-size:32px;color:var(--gold)}
+.close,.exit{position:absolute;right:6px;top:6px;width:44px;height:44px;display:grid;place-items:center;border-radius:50%}
+#qr-dialog img{width:min(100%,248px);height:auto;margin:22px auto 24px;border-radius:8px}
+.numerals{display:flex;align-items:center;justify-content:center;gap:4px;font:28px/1.2 var(--ser);letter-spacing:.1em;color:var(--gold);margin:6px 0 19px}
+.numerals svg{width:20px;height:20px}
+.postcard p{margin:17px 0;line-height:1.5;text-wrap:balance}
+.postcard .sign{font:italic 22px/1.3 var(--ser);color:var(--gold)}
+@media(hover:hover){.web:hover,.channel:hover{transform:translateY(-2px);filter:brightness(1.1)}.save:hover{filter:brightness(1.06)}.quick a:hover,.wordmark:hover{text-decoration:underline;text-underline-offset:5px}}
+@media(max-width:495px){body{background:var(--pine)}main{align-items:flex-start;padding:max(env(safe-area-inset-top),0px) 0 max(env(safe-area-inset-bottom),0px)}article{width:100%;box-shadow:none;border-radius:0}}
+@media(max-height:820px) and (min-width:496px){main{padding:10px 0}article{width:min(100%,404px)}}
+@media(max-height:738px){nav{margin-top:13px;padding-top:13px;gap:8px}.contact{padding-block:14px}.channels{margin:9px 0 0}.web{min-height:62px;padding-block:8px}.winter{padding-bottom:4px;margin-top:-12px}.save{min-height:45px}}
+@container (max-width:345px){.quick{font-size:12px;gap:0 9px}.role{font-size:13.5px}.studio strong{letter-spacing:.052em}.qr svg{width:21px;height:21px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}#flakes{display:none}.weather{display:none}}
+
 </style>
-<script defer src="/assets/private/site.js"></script><script defer src="/assets/private/season.js"></script><meta name="robots" content="noindex,follow"></head><body class="card"><main id="main"><div class="vcard" id="top"><div class="cardbar"><a class="mini" href="/">LEONTEV.PRO</a><button type="button" class="only-snow weather" title="Остановить снег" aria-label="Остановить снег" aria-pressed="true"><svg viewbox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v20M3.34 7l17.32 10M3.34 17 20.66 7M9.5 3.9 12 6l2.5-2.1M9.5 20.1 12 18l2.5 2.1M3.8 10.1 6.8 9l-.6-3.15M20.2 13.9 17.2 15l.6 3.15M3.8 13.9 6.8 15l-.6 3.15M20.2 10.1 17.2 9l.6-3.15" stroke-width="1.35"></path></svg></button></div><div class="only-snow crown"><button type="button" class="token" data-wish aria-label="Открыть новогоднее пожелание" aria-haspopup="dialog">2027</button></div>
-<img class="portrait" src="/assets/private/pavel.jpg" width="768" height="768" alt="Павел Леонтьев"><h1 id="name">Павел Леонтьев</h1><p>Переговоры для собственников бизнеса</p>
-<div class="channels"><a class="channel max" href="https://max.ru/u/f9LHodD0cOIlFPeC7fjqiftAOPJhb94BRVUTJibuhFbhBWIT3RSeWDcrhGE" target="_blank" rel="noopener noreferrer" title="Написать в MAX" aria-label="Написать в MAX"><i><svg aria-hidden="true" viewbox="0 0 24 24" width="26" height="26" fill="currentColor"><path fill-rule="evenodd" d="M12.22 2a9.99 9.99 0 1 1-4.78 18.76c-1.45.96-3.56 1.44-4.4.56-.8-.85-.32-2.24-.43-3.75C2.46 15.8 2 14 2 12.08A10.05 10.05 0 0 1 12.22 2ZM6.99 12.24c0 1.72.43 3.04.99 3.93.25.39.48.5.84.36l1.13-.55A4.95 4.95 0 0 0 17.13 12c.03-2.9-2.22-5.07-5.03-5.07-2.99 0-5.11 2.39-5.11 5.31Z"></path></svg></i></a><a class="channel mail" href="mailto:leontev@leontevpro.ru" title="Почта · leontev@leontevpro.ru" aria-label="Почта · leontev@leontevpro.ru"><i><svg viewbox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.25" y="4.65" width="19.5" height="14.7" rx="2.6"></rect><path d="m3 6 9 7 9-7"></path></svg></i></a><a class="channel phone" href="tel:+79264360320" title="Позвонить · +7 926 436-03-20" aria-label="Позвонить · +7 926 436-03-20"><i><svg aria-hidden="true" viewbox="0 0 24 24" width="22" height="22" fill="currentColor" stroke="currentColor" stroke-width=".9" stroke-linecap="round" stroke-linejoin="round"><path d="M7.6 2.8c.55.04 1 .43 1.16.96l1.02 3.57c.16.55.01 1.07-.4 1.48l-1.63 1.67a15 15 0 0 0 5.78 5.77l1.68-1.64c.4-.4.92-.56 1.46-.4l3.57 1.02c.56.16.92.61.96 1.16l.08 2.59c.04 1.44-1.07 2.53-2.5 2.38C10.2 20.5 3.5 13.8 2.64 5.22c-.15-1.43.94-2.54 2.38-2.5Z"></path></svg></i></a><a class="qr-open" id="show-qr" title="Показать QR-код визитки" aria-label="Показать QR-код визитки" href="/card/qr-card.png"><svg viewbox="0 0 24 24" width="25" height="25" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="6.5" height="6.5" rx="1"></rect><rect x="14.5" y="3" width="6.5" height="6.5" rx="1"></rect><rect x="3" y="14.5" width="6.5" height="6.5" rx="1"></rect><path d="M14 14h3v3h-3zm7 0v3m-7 4h3m4 0h-.4"></path></svg></a></div>
-<a class="btn" download="Pavel-Leontev.vcf" href="/card/pavel-leontev.vcf"><svg viewBox="0 0 24 24" width="21" height="21" stroke="currentColor" stroke-width="1.5" fill="none" aria-hidden="true"><path d="M12 2v13m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>Сохранить контакт с фото</a>
-<div class="numbers"><a href="tel:+79264360320">+7 926 436-03-20</a><a href="mailto:leontev@leontevpro.ru">leontev@leontevpro.ru</a></div>
-<div class="more"><a class="textlink" href="/">Сайт<svg width="23" height="16" viewBox="0 0 24 16" aria-hidden="true" stroke="currentColor" stroke-width="1.4" fill="none"><path d="M1 8h20m-7-6 7 6-7 6"/></svg></a><a class="textlink" href="/#experience">Практика<svg width="23" height="16" viewBox="0 0 24 16" aria-hidden="true" stroke="currentColor" stroke-width="1.4" fill="none"><path d="M1 8h20m-7-6 7 6-7 6"/></svg></a></div><button class="gift only-snow" type="button" data-wish aria-haspopup="dialog"><svg width="18" height="18" viewBox="0 0 32 32" aria-hidden="true" fill="currentColor"><path d="M16 0 Q17 15 32 16 Q17 17 16 32 Q15 17 0 16 Q15 15 16 0Z"/><path d="m6 6 20 20M6 26 26 6" stroke="currentColor"/></svg>Пожелание от Павла</button></div><dialog id="qr-dialog" aria-labelledby="qr-title" aria-describedby="qr-help">
-  <button class="close" type="button" id="close-qr" aria-label="Закрыть QR-код"><svg viewbox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 6 12 12M6 18 18 6"></path></svg></button>
-  <h2 id="qr-title">Моя визитка</h2>
-  <img src="/card/qr-card.png" alt="QR-код визитки Павла Леонтьева">
-  <p id="qr-help">Наведите камеру телефона, чтобы открыть визитку и сохранить контакт.</p>
-  <a class="qr-download" href="/card/qr-card.png" download="Pavel-Leontev-QR.png" target="_blank" rel="noopener noreferrer">Скачать QR-код</a>
-</dialog></main><dialog id="wish" aria-labelledby="congrats"><button type="button" aria-label="Закрыть пожелание" class="exit"><svg viewbox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 6 12 12M6 18 18 6"></path></svg></button><div class="postcard"><div class="numerals">20 <svg viewbox="0 0 32 32" aria-hidden="true" fill="currentColor"><path d="M16 0Q16.6 14.7 32 16Q16.6 16.6 16 32Q15.4 16.8 0 16Q15.2 15.1 16 0"></path><path d="m7 7 18 18m0-18L7 25" stroke="currentColor" stroke-width=".65"></path></svg> 27</div><h2 id="congrats">С Новым годом!</h2><p>Желаю вам встретить людей, с которыми захочется начать общее дело.</p><p>И пусть за вашим столом как можно чаще собираются те, кого вы любите.</p><p class="sign">Павел Леонтьев</p></div></dialog><div id="flakes" aria-hidden="true" hidden></div></body></html>
+<script defer src="../assets/private/season.js"></script>
+</head>
+<body>
+<main id="main">
+<article id="top" aria-labelledby="name">
+<header>
+ <a class="wordmark" href="https://leontieva.media/" target="_blank" rel="noopener noreferrer" aria-label="LEONTIEVA MEDIA">LEONTIEVA MEDIA</a>
+ <a class="qr" id="show-qr" href="./qr-card.png" target="_blank" rel="noopener noreferrer" aria-label="Показать QR-код визитки" title="Показать QR-код"><svg viewBox="0 0 24 24" width="25" height="25" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="6.5" height="6.5" rx="1"></rect><rect x="14.5" y="3" width="6.5" height="6.5" rx="1"></rect><rect x="3" y="14.5" width="6.5" height="6.5" rx="1"></rect><path d="M14 14h3v3h-3zm7 0v3m-7 4h3m4 0h-.4"></path></svg></a>
+</header>
+<div class="cover">
+ <div class="portrait"><img src="../assets/private/pavel.webp" width="768" height="1024" alt="Павел Леонтьев" fetchpriority="high"></div>
+ <h1 id="name">Павел<br>Леонтьев</h1>
+</div>
+<p class="role">Партнёр по стратегии и развитию</p>
+<nav aria-label="Сайты">
+ <a class="web studio" href="https://leontieva.media/" target="_blank" rel="noopener noreferrer">
+  <span><strong>LEONTIEVA MEDIA</strong><small>leontieva.media</small></span><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M5 5h14v14"/></svg>
+ </a>
+ <a class="web practice" href="https://leontev.pro/" target="_blank" rel="noopener noreferrer">
+  <span><strong>Павел Леонтьев</strong><small>leontev.pro</small></span><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M5 5h14v14"/></svg>
+ </a>
+</nav>
+<div class="contact">
+ <a class="save" href="./pavel-leontev.vcf?v=20261220" download="Pavel-Leontev.vcf"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8.7" cy="7.4" r="4"/><path d="M1.5 20v-1c0-3.4 3-5.6 7.2-5.6 2.2 0 3.8.5 5 1.6M18.7 7.4v7m-3.5-3.5h7"/></svg>Сохранить контакт</a>
+ <div class="channels" role="group" aria-label="Связаться с Павлом"><a class="channel max" href="https://max.ru/u/f9LHodD0cOIlFPeC7fjqiftAOPJhb94BRVUTJibuhFbhBWIT3RSeWDcrhGE" target="_blank" rel="noopener noreferrer" title="Написать в MAX" aria-label="Написать в MAX"><i><svg aria-hidden="true" viewBox="0 0 24 24" width="26" height="26" fill="currentColor"><path fill-rule="evenodd" d="M12.22 2a9.99 9.99 0 1 1-4.78 18.76c-1.45.96-3.56 1.44-4.4.56-.8-.85-.32-2.24-.43-3.75C2.46 15.8 2 14 2 12.08A10.05 10.05 0 0 1 12.22 2ZM6.99 12.24c0 1.72.43 3.04.99 3.93.25.39.48.5.84.36l1.13-.55A4.95 4.95 0 0 0 17.13 12c.03-2.9-2.22-5.07-5.03-5.07-2.99 0-5.11 2.39-5.11 5.31Z"></path></svg></i></a><a class="channel telegram" href="https://t.me/pavelleontev" target="_blank" rel="noopener noreferrer" title="Написать в Telegram" aria-label="Написать Павлу в Telegram"><i><svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor" aria-hidden="true"><path d="M2.2 11.1C7.6 8.75 11.18 7.19 13 6.44c5.14-2.14 6.21-2.51 6.91-2.53.16 0 .5.04.72.22.19.16.25.38.27.54.03.16.06.51.03.78-.29 2.94-1.51 10.06-2.15 13.34-.27 1.39-.79 1.85-1.3 1.89-1.09.1-1.92-.72-2.98-1.42-1.65-1.08-2.57-1.75-4.17-2.81-1.86-1.22-.66-1.9.4-3  .28-.29 5.08-4.66 5.17-5.05.01-.05.02-.23-.09-.33-.12-.1-.28-.06-.4-.03-.17.04-2.81 1.79-7.93 5.24-.75.52-1.43.78-2.04.76-.67-.01-1.97-.38-2.94-.7-1.18-.38-2.11-.59-2.03-1.25.04-.35.61-.68 1.73-.99Z"/></svg></i></a><a class="channel mail" href="mailto:leontev@leontevpro.ru" title="Почта · leontev@leontevpro.ru" aria-label="Почта · leontev@leontevpro.ru"><i><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.25" y="4.65" width="19.5" height="14.7" rx="2.6"></rect><path d="m3 6 9 7 9-7"></path></svg></i></a><a class="channel phone" href="tel:+79264360320" title="Позвонить · +7 926 436-03-20" aria-label="Позвонить · +7 926 436-03-20"><i><svg aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="currentColor" stroke="currentColor" stroke-width=".9" stroke-linecap="round" stroke-linejoin="round"><path d="M7.6 2.8c.55.04 1 .43 1.16.96l1.02 3.57c.16.55.01 1.07-.4 1.48l-1.63 1.67a15 15 0 0 0 5.78 5.77l1.68-1.64c.4-.4.92-.56 1.46-.4l3.57 1.02c.56.16.92.61.96 1.16l.08 2.59c.04 1.44-1.07 2.53-2.5 2.38C10.2 20.5 3.5 13.8 2.64 5.22c-.15-1.43.94-2.54 2.38-2.5Z"></path></svg></i></a></div>
+ <div class="quick"><a href="tel:+79264360320">+7 926 436-03-20</a><a href="mailto:leontev@leontevpro.ru">leontev@leontevpro.ru</a></div>
+</div>
+<div class="winter"><span></span><button class="weather" type="button" title="Остановить снег" aria-label="Остановить снег" aria-pressed="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v20M3.34 7l17.32 10M3.34 17 20.66 7M9.5 3.9 12 6l2.5-2.1M9.5 20.1 12 18l2.5 2.1M3.8 10.1 6.8 9l-.6-3.15M20.2 13.9 17.2 15l.6 3.15M3.8 13.9 6.8 15l-.6 3.15M20.2 10.1 17.2 9l.6-3.15" stroke-width="1.35"></path></svg></button><button class="year" type="button" data-wish aria-label="Открыть новогоднее пожелание" aria-haspopup="dialog">2027</button><span></span></div>
+</article>
+</main>
+<dialog id="qr-dialog" aria-labelledby="qr-title">
+ <button type="button" class="close" id="close-qr" aria-label="Закрыть QR-код"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 6 12 12M6 18 18 6"></path></svg></button>
+ <h2 id="qr-title">Моя визитка</h2>
+ <img src="./qr-card.png" alt="QR-код для перехода на leontev.pro/card/" width="594" height="594">
+ <a class="save" href="./qr-card.png" download="Pavel-Leontev-QR.png" target="_blank" rel="noopener noreferrer">Скачать QR-код</a>
+</dialog>
+<dialog id="wish" aria-labelledby="congrats"><button type="button" aria-label="Закрыть пожелание" class="exit"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 6 12 12M6 18 18 6"></path></svg></button><div class="postcard"><div class="numerals">20 <svg viewBox="0 0 32 32" aria-hidden="true" fill="currentColor"><path d="M16 0Q16.6 14.7 32 16Q16.6 16.6 16 32Q15.4 16.8 0 16Q15.2 15.1 16 0"></path><path d="m7 7 18 18m0-18L7 25" stroke="currentColor" stroke-width=".65"></path></svg> 27</div><h2 id="congrats">С Новым годом!</h2><p>Желаю вам встретить людей, с которыми захочется начать общее дело.</p><p>И пусть за вашим столом как можно чаще собираются те, кого вы любите.</p><p class="sign">Павел Леонтьев</p></div></dialog>
+<div id="flakes" aria-hidden="true" hidden></div>
+<script>
+const qr=document.getElementById('qr-dialog');
+const show=document.getElementById('show-qr');
+if(typeof qr.showModal==='function'){
+  show.setAttribute('aria-haspopup','dialog');
+  show.addEventListener('click',e=>{e.preventDefault();if(!qr.open)qr.showModal()});
+  document.getElementById('close-qr').addEventListener('click',()=>qr.close());
+  qr.addEventListener('click',e=>{
+    if(e.target!==qr)return;
+    const rect=qr.getBoundingClientRect();
+    if(e.clientX<rect.left||e.clientX>rect.right||e.clientY<rect.top||e.clientY>rect.bottom)qr.close();
+  });
+}
+</script>
+</body></html>
