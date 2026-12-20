@@ -57,6 +57,8 @@ header{position:relative;z-index:5}
 .channel,.qr-open{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;transition:transform .22s}
 .channel i,.qr-open{color:white;display:grid;place-items:center;width:42px;height:42px;border-radius:50%}
 .max i{background:linear-gradient(140deg,#04a5dc 4%,#2154bf 55%,#7832bf)}
+.telegram i{background:linear-gradient(165deg,#34b9ef,#218bcc)}
+.telegram svg{transform:translateX(1px)}
 .phone i{background:#176e52}
 .mail i{background:#ae4537}
 .qr-open{background:var(--navy)}
@@ -487,15 +489,22 @@ html[data-look=winter] .vcard .portrait{position:relative;margin-top:-42px;borde
  .foot .gift{flex:1 0 100%;justify-content:flex-start}
  .firstmeet h2 em{font-size:.94em}
 }
-@media(max-width:388px){
- header .brand{font-size:18px}
- .chapter{font-size:12px;gap:5px}
- .chapter .no{font-size:17px}
+@media(max-width:440px),(min-width:741px) and (max-width:835px){
  .offer .btn svg{display:none}
  .offer .btn{padding-inline:13px;font-size:13px}
  .offer .actions{gap:8px}
  .offer .channels{gap:0}
  .offer .channel i{width:38px;height:38px}
+}
+@media(max-width:369px){
+ .offer .btn{width:100%;font-size:14px}
+ .offer .channels{width:100%;justify-content:space-evenly}
+}
+@media(max-width:388px){
+ header .brand{font-size:18px}
+ .chapter{font-size:12px;gap:5px}
+ .chapter .no{font-size:17px}
+ .personal .channels{gap:5px}
  .personal-note svg{display:none}
  .vcard h1{font-size:27px}
  .vcard .channels{gap:12px}
